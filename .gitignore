@@ -1,0 +1,15 @@
+# pixi environment
+.pixi/
+
+# macOS
+.DS_Store
+._*
+
+# Trash safety folder
+trash/
+
+# Jekyll build artifacts
+_site/
+.jekyll-cache/
+.jekyll-metadata
+Gemfile.lock

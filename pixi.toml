@@ -1,0 +1,14 @@
+[workspace]
+authors = ["Joe Ferrara <62095+JoeFerrara@users.noreply.github.com>"]
+channels = ["https://conda.modular.com/max", "conda-forge"]
+name = "mojo-24-languages"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+modular = ">=26.3.0,<27"
+
+[pypi-dependencies]
+edge-tts = ">=7.2.8, <8"
